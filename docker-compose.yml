@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:15 # was getting an error in my Docker Desktop "The suggested container configuration for 18+ is to place a single mount"
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: solaceassignment
+    volumes:
+      - psql:/var/lib/postgresql/data
+    ports:
+      - 5432:5432
+volumes:
+  psql:
+    driver: local

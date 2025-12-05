@@ -1,0 +1,9 @@
+{
+  // Enable legacy ESLint auto-fix setting for older setups
+  "eslint.autoFixOnSave": true,
+
+  // Recommended (modern) setting to run ESLint fixes on save
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  }
+}
