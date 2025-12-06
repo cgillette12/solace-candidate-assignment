@@ -28,10 +28,20 @@ Updated the layout from a table view to card components.
 
 Improved the search and reset buttons for better usability.
 
-Enhancements if i had more time. 
-would like to have diffetent filter drop downs or have the search include a quick look up dropdown. 
-Be able to hover over different advicates with some animation. 
-have the advicates be selectable to open a modal to show more details or other actions. maybe have a get in contact button.
-Add email to advocates. 
-clean up the cards specialties to have a learn more or better positioning. 
-would have love to have limit with pagination on number of cards displayed. 
+Advanced Filtering:
+Add additional filter dropdowns or implement an intelligent search bar with type-ahead suggestions for quicker lookup.
+
+Interactive Advocate Cards:
+Introduce hover animations to provide a more dynamic, engaging experience when browsing advocate profiles.
+
+Detailed Advocate Modal:
+Make each advocate selectable, opening a modal with expanded details and additional actions—such as a “Get in Contact” button or related information.
+
+Additional Advocate Data:
+Include email addresses or other optional fields to make each profile more complete and actionable.
+
+Improved Specialties Layout:
+Refine the presentation of specialties on each card, possibly adding a “Learn More” option or repositioning elements for better visual hierarchy.
+
+Pagination & Load Management:
+Add pagination or card limits to improve performance and reduce page clutter, especially as the dataset grows.
